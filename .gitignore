@@ -245,3 +245,7 @@ storage/
 .idea/
 .DS_Store
 Thumbs.db
+
+# SQLite databases
+*.db
+*.sqlite
