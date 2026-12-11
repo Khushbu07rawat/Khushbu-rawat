@@ -99,7 +99,7 @@ function Auth() {
 
       if (data.session) {
         showMsg("Account created successfully!");
-        navigate("/Dashboard",{replace: true});
+        navigate("/dashboard", { replace: true });
       } else {
         showMsg(
           "Registration successful! Please check your email to verify your account."
@@ -129,7 +129,7 @@ function Auth() {
       setUser(data.user);
       showMsg("Login successful! Welcome back.");
 
-      navigate("/Dashboard",{replace: true});
+      navigate("/dashboard", { replace: true });
     } catch (error) {
       showMsg(error.message || "Login failed.", "error");
     } finally {
