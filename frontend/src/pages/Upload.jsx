@@ -5,10 +5,8 @@ import {
   FileText,
   X,
   CheckCircle2,
-  BookOpen,
-  ArrowLeft
+  BookOpen
 } from "lucide-react";
-import { Link } from "react-router-dom";
 import "./Upload.css";
 import SideBar from "../components/SideBar";
 

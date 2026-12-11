@@ -8,7 +8,6 @@ import PYQAnalysis from "./pages/PYQAnalysis";
 import StudyPlan from "./pages/StudyPlan";
 import MySubjects from "./pages/MySubjects";
 import Settings from "./pages/Settings";
-import { Settings2 } from "lucide-react";
 
 function App() {
   return (
