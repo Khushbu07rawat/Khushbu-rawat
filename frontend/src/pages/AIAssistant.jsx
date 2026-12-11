@@ -1,20 +1,14 @@
 import { useState } from "react";
 import {
-  GraduationCap,
   MessageCircle,
   BookOpen,
   Brain,
   Send,
-  Plus,
-  FileText,
   Sparkles,
   User,
-  ChevronDown,
-  Menu,
-  Trash2
+  ChevronDown
 } from "lucide-react";
 
-import { Link } from "react-router-dom";
 import SideBar from "../components/SideBar";
 import "./AIAssistant.css";
 

@@ -1,7 +1,6 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState } from "react";
 import "./PYQAnalysis.css";
-import SideBar from "../components/SideBar"
+import SideBar from "../components/SideBar";
 
 function PYQAnalysis() {
   const [subject, setSubject] = useState("Data Structures");

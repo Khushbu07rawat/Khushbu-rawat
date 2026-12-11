@@ -1,14 +1,10 @@
 import {
   GraduationCap,
-  LayoutDashboard,
   BookOpen,
   Upload,
   Brain,
   BarChart3,
   CalendarDays,
-  Settings,
-  Bell,
-  Search,
   FileText,
   ArrowUpRight,
   Plus,
@@ -18,7 +14,6 @@ import {
 
 import "./Dashboard.css";
 import Sidebar from "../components/SideBar";
-import Subjects from "./MySubjects";
 
 function Dashboard() {
   const subjects = [
